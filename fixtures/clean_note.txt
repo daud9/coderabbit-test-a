@@ -1,0 +1,4 @@
+Clean auto-approval test note.
+
+This is a harmless documentation-only change for the CodeRabbit auto-approval low-risk test. It introduces no code, dependencies, or behavior changes.
+
